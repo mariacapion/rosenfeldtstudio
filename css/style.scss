@@ -1,7 +1,27 @@
+/*------------------------------------------------------------------
+[Layout]
+
+* body
+    + Header / #header
+    + Main / #content
+        - Div / .slider
+    + Section / .beyond
+    + Section / .studio
+    + Section / .gallery
+    + Section / .options
+    + Footer / #footer
+
+
+Navigation    #nav
+-------------------------------------------------------------------*/
+
+
 /* ======================================
    Variabler
 ====================================== */
 $background-color: #ffffff;
+
+
 
 /* ======================================
    Mixins
@@ -9,9 +29,6 @@ $background-color: #ffffff;
 
 
 
-/* ======================================
-   Body
-====================================== */
 body{
         background-color: $background-color;
 }
