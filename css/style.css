@@ -3,6 +3,7 @@
 
 * body
     + Header / #header
+         - nav
     + Main / #content
         - Div / .slider
     + Section / .beyond
@@ -21,5 +22,18 @@ Navigation    #nav
    Mixins
 ====================================== */
 body {
+  margin: 0;
+  box-sizing: border-box;
   background-color: #ffffff;
+}
+
+a {
+  text-decoration: none;
+}
+
+nav ul {
+  display: flex;
+}
+nav ul a {
+  justify-content: center;
 }/*# sourceMappingURL=style.css.map */

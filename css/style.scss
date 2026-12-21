@@ -3,6 +3,7 @@
 
 * body
     + Header / #header
+         - nav
     + Main / #content
         - Div / .slider
     + Section / .beyond
@@ -30,5 +31,19 @@ $background-color: #ffffff;
 
 
 body{
-        background-color: $background-color;
+   margin: 0;
+   box-sizing: border-box;
+   background-color: $background-color;
+}
+
+a {
+   text-decoration: none;
+}
+
+nav ul {
+   display: flex;
+
+   a {
+      justify-content: center;
+   }
 }
